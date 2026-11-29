@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="lab_6_1_r.vcxproj" Id="28c606da-d47e-4d30-afc8-31d93019961f" />
+  <Project Path="UnitTest1/UnitTest1.vcxproj" />
 </Solution>
